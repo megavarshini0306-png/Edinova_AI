@@ -1,0 +1,95 @@
+python
+java
+javascript
+typescript
+c++
+c#
+kotlin
+swift
+go
+rust
+scala
+r
+matlab
+sql
+mysql
+postgresql
+mongodb
+redis
+firebase
+sqlite
+oracle
+html
+css
+react
+angular
+vue
+nodejs
+express
+django
+flask
+spring boot
+fastapi
+docker
+kubernetes
+jenkins
+git
+github
+gitlab
+ci/cd
+aws
+azure
+gcp
+linux
+bash
+terraform
+ansible
+machine learning
+deep learning
+nlp
+computer vision
+data science
+scikit-learn
+tensorflow
+pytorch
+keras
+pandas
+numpy
+matplotlib
+seaborn
+spark
+hadoop
+airflow
+power bi
+tableau
+excel
+statistics
+data analysis
+data visualization
+etl
+data warehouse
+flutter
+dart
+android
+ios
+mobile development
+rest api
+graphql
+microservices
+agile
+scrum
+devops
+mlops
+blockchain
+cybersecurity
+ethical hacking
+network security
+penetration testing
+firewalls
+cloud computing
+serverless
+bert
+transformers
+huggingface
+opencv
+image processing

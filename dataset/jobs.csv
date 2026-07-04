@@ -1,0 +1,21 @@
+role,skills,company,description
+Data Analyst,python|sql|excel|power bi|tableau|statistics,TCS Wipro Cognizant,Analyze data to extract business insights using statistical methods and visualization tools
+Data Scientist,python|machine learning|statistics|deep learning|nlp|pandas|numpy,Amazon Google Microsoft,Build predictive models and extract insights from large datasets
+ML Engineer,python|tensorflow|pytorch|scikit-learn|mlops|docker|kubernetes,Google Amazon Meta,Design and deploy machine learning models at scale
+Web Developer,html|css|javascript|react|nodejs|mongodb,Infosys HCL Accenture,Build responsive and interactive web applications
+Flutter Developer,flutter|dart|firebase|rest api|mobile development,Zoho Freshworks Swiggy,Develop cross-platform mobile applications using Flutter framework
+Backend Developer,python|java|nodejs|express|django|flask|postgresql|mysql,IBM Oracle Capgemini,Build and maintain server-side logic and database management
+DevOps Engineer,docker|kubernetes|jenkins|git|linux|aws|azure,Amazon Microsoft Google,Automate and optimize software development and deployment pipelines
+Cybersecurity Analyst,network security|ethical hacking|penetration testing|firewalls|linux,Deloitte KPMG IBM,Protect systems and networks from cyber threats
+Cloud Engineer,aws|azure|gcp|terraform|cloud computing|linux,Amazon Microsoft Google,Design and manage cloud infrastructure and services
+AI Research Scientist,python|deep learning|nlp|computer vision|pytorch|tensorflow,Google DeepMind OpenAI,Advance the state of AI through research and experimentation
+Business Intelligence Developer,sql|power bi|tableau|data warehouse|etl|reporting,Accenture TCS Capgemini,Create BI solutions to help organizations make data-driven decisions
+Database Administrator,mysql|postgresql|mongodb|sql|oracle,Oracle IBM TCS,Manage and maintain database systems ensuring performance and reliability
+React Developer,javascript|react|redux|html|css|nodejs,Infosys Wipro HCL,Build dynamic and responsive user interfaces using React framework
+Python Developer,python|django|flask|rest api|postgresql|git,Freshworks Zoho Razorpay,Develop web applications and APIs using Python frameworks
+Android Developer,java|kotlin|android sdk|firebase|rest api,Samsung Paytm,Build native Android mobile applications
+iOS Developer,swift|objective-c|xcode|ios sdk|firebase|rest api,Apple Samsung,Build native iOS mobile applications
+Data Engineer,python|spark|hadoop|sql|etl|airflow,Amazon Google Netflix,Build and maintain data pipelines and infrastructure
+NLP Engineer,python|nlp|spacy|nltk|transformers|bert|deep learning,Google Amazon IBM,Develop natural language processing systems and models
+Computer Vision Engineer,python|opencv|tensorflow|pytorch|image processing|deep learning,Google Meta Amazon,Build systems that interpret and understand visual data
+Full Stack Developer,html|css|javascript|react|nodejs|python|flask|mongodb|postgresql,TCS Infosys Accenture,Develop both frontend and backend components of web applications
